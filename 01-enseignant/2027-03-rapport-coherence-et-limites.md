@@ -11,7 +11,7 @@
 | Backlog | 14 stories : 10 obligatoires (26 points) et 4 bonus (11 points), formulé de la même façon dans tous les documents |
 | Scrum Master | Groupe 1 : B1, B2, B3, B3, B1 ; groupe 2 : B1, B2, B3, B3, B4 (S1, S2, S3, S3 bis, S4) |
 | Cours communs | 19/01 threads, mutex, sémaphore ; 26/01 sockets, sans TP |
-| Vocabulaire | « mini-projet Cyber » partout ; « point de séance » (plus de « point quotidien ») ; « épreuve E6 » n'est pas employée |
+| Vocabulaire | « mini-projet Cyber » partout ; « point de séance » (un seul nom pour ce moment) ; l'ancien intitulé de l'épreuve n'est pas employé |
 | Noms de branches | `feature/us-xx-...` en minuscules partout, y compris dans les guides de codage ; `fourni/US-xx-...`, `bonus/US-xx-...`, `depart-seance-N` |
 | Liens | Toutes les pages HTML des deux dépôts : aucun lien interne cassé |
 | Points de reprise | `depart-seance-3`, `3bis`, `4`, `5` : compilés sans avertissement ; `3bis`, `4` et `5` passent tous leurs tests (55, 64, 71) ; `3` n'échoue que sur les tests à trous et sur US-05/US-06, par construction |
@@ -26,9 +26,9 @@
 ## 2. Corrections faites pendant la relecture
 
 - **Backlog** : « 14 stories, 26 points » (ambigu) remplacé par « 10 obligatoires (26 points) et 4 bonus (11 points) ».
-- **Accompagnements** : mercredis 6, 13, 20 et 27/01 (1 h par groupe) ; ancienne mention du seul 13/01 retirée.
+- **Accompagnements** : mercredis 6, 13, 20 et 27/01 puis 3/02 (1 h par groupe) ; ancienne mention du seul 13/01 retirée.
 - **Branches** : `feature/US-` devenu `feature/us-` dans le guide Git, le guide des branches et les guides de codage.
-- **Guide Git** : séparateur du tableau des TP, « point quotidien » devenu « point de séance », coche **Include all branches** ajoutée pour les points de reprise.
+- **Guide Git** : séparateur du tableau des TP, ancien nom du point de début de séance remplacé par « point de séance », dépôts de groupe créés vides par l'enseignante puis remplis par `git push gN --all` (points de reprise inclus).
 - **Guide Visual Paradigm** : remis à jour (liste des diagrammes, acteurs, exigences EX-01 à EX-15, numérotation).
 - **Descriptions des diagrammes** : « cinq acteurs » corrigé en quatre ; nouvelle entrée `uml-classes-evolution`.
 - **Performance** : tableau, rapports de croissance et chiffre de CR-14 mis à jour.

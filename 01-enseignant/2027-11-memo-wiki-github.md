@@ -43,7 +43,7 @@ Les schémas du mémo illustré sont dans le dossier `images/` du wiki (affichag
 
 ## 5. Étape 2 : publier les pages avec Git
 
-Dézippez `wiki-ressources.zip` à côté de l'endroit où vous clonez. Dans un terminal (Git Bash, ou PowerShell avec Git) :
+Le dossier `wiki-ressources` du paquet contient les pages ; copiez-le à côté de l'endroit où vous clonez. Dans un terminal (Git Bash, ou PowerShell avec Git) :
 
 ```bash
 git clone https://github.com/LPROJET/cyberlog2027-ressources.wiki.git
@@ -95,7 +95,7 @@ git push origin HEAD
 
 ## 8. Wiki ou page web (GitHub Pages) ?
 
-Le dépôt a déjà `index.html` et d'autres pages, prévues pour GitHub Pages. Le wiki est plus simple à lire au quotidien et à corriger en ligne ; la page web est plus fidèle à la mise en page des documents. Rien n'oblige à publier les deux : ne gardez que ce que vous voulez entretenir. Dans les deux cas, les documents de référence restent les fichiers du dépôt.
+Le dépôt a déjà `index.html` et d'autres pages, prévues pour GitHub Pages. Le wiki est plus simple à lire tous les jours et à corriger en ligne ; la page web est plus fidèle à la mise en page des documents. Rien n'oblige à publier les deux : ne gardez que ce que vous voulez entretenir. Dans les deux cas, les documents de référence restent les fichiers du dépôt.
 
 ## 9. Ce qui a été vérifié, ce qui ne l'a pas été
 

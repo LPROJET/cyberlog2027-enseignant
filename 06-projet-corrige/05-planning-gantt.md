@@ -3,9 +3,11 @@
 ![Gantt](diagrammes/gantt.png)
 
 ## Planning par séance
+Le dépôt, Git et GitHub sont mis en place le 5/01 (lancement) ; les binômes sont constitués ce jour-là.
+
 | Séance | Date | Tâches du groupe | Point d'étape |
 |---|---|---|---|
-| S1 | 8/01 | cahier des charges, backlog, dépôt, Kanban, CI, diagrammes de cadrage, premières stories | backlog estimé, dépôt prêt |
+| S1 | 8/01 | rattrapage Git, backlog, distribution des stories, diagrammes de cadrage, mini-leçon Doxygen, premier test, tests de la première story | backlog estimé, stories réparties, premier test |
 | S2 | 15/01 | stories du sprint 1, revue R1 | **fin du sprint 1** ; rétrospective |
 | S3 | 19/01 | US-05, US-06, US-11 | stories fusionnées |
 | S3 bis | 22/01 | US-13 | threads, mutex, sémaphore observés et expliqués |

@@ -1,6 +1,6 @@
 # Cahier de séance : Groupe 2 · S1 (ven. 8/01)
 
-**Analyse, backlog, dépôt.** Backlog estimé, dépôt du groupe prêt, stories réparties par niveau, diagrammes de cadrage, première story commencée.
+**Backlog, répartition, conception, Doxygen, premier test.** Backlog estimé, dépôt du groupe prêt, stories réparties par niveau, diagrammes de cadrage, première story commencée.
 
 Scrum Master du jour : **B1**. Dépôt : `LPROJET/cyberlog2027-g2`.
 
@@ -8,12 +8,16 @@ Scrum Master du jour : **B1**. Dépôt : `LPROJET/cyberlog2027-g2`.
 
 | Minute | Étape |
 |---|---|
-| 0:00 | Accueil, point de séance (10 min, Scrum Master B1 : seul moment où l'on explique la règle) |
-| 0:10 | Dépôt du groupe : clone, Visual Studio, compiler, `tests_unitaires` (15 min) |
-| 0:25 | Analyse : `exemple.log`, cahier des charges, questions (30 min) |
-| 0:55 | Backlog : estimation, ordre, répartition des stories par niveau (30 min) |
-| 1:25 | Diagrammes de cadrage collectifs (20 min) |
-| 1:45 | Première story : branche + premier test à trous (15 min) |
+| 0:00 | Accueil, point de séance (5 min, Scrum Master B1 : seul moment où l'on explique la règle) |
+| 0:05 | Rattrapage Git / Visual Studio pour ceux qui n'ont pas fini le 5/01 : clone, compiler, `tests_unitaires` (10 min) |
+| 0:15 | Backlog : lecture de `exemple.log` et du cahier des charges, estimation des stories avec le Product Owner (15 min) |
+| 0:30 | Distribution des stories par binôme, selon le niveau (10 min) |
+| 0:40 | Conception : diagrammes de cadrage collectifs (10 min) |
+| 0:50 | Pause (10 min) |
+| 1:00 | Mini-leçon Doxygen : commenter une fonction (15 min) |
+| 1:15 | Premier test « à trous » complété, branche `feature/` (15 min) |
+| 1:30 | Tests de la première story (20 min) |
+| 1:50 | Bilan, Kanban à jour (10 min) |
 
 ## À préparer avant la séance
 

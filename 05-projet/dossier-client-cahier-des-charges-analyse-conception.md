@@ -495,13 +495,13 @@ Sprint 1 : US-10, US-01, US-02, US-03, US-04 = 13 points. Sprint 2 : US-05, US-0
 
 ## 7.3 Planning
 
-Six séances de 2 heures : S1 (8/01), S2 (15/01), S3 (19/01), S3 bis (22/01), S4 (26/01) et S5 (29/01, soutenances). Les 5, 19 et 26 janvier comportent aussi 1 h de cours commun ; des accompagnements d'1 h par groupe ont lieu les mercredis 6, 13, 20 et 27 janvier. La figure 25 place les tâches sur les séances.
+Six séances de 2 heures : S1 (8/01), S2 (15/01), S3 (19/01), S3 bis (22/01), S4 (26/01) et S5 (29/01, soutenances). Les 5, 19 et 26 janvier comportent aussi 1 h de cours commun ; des accompagnements d'1 h par groupe ont lieu les mercredis 6, 13, 20 et 27 janvier et 3 février, en dehors du projet. Le dépôt, Git et GitHub sont mis en place le 5/01. La figure 25 place les tâches sur les séances.
 
 ![Figure 25. Diagramme de Gantt : 2 sprints, 6 séances](dossier-client-diagrammes/gantt.png)
 
 | Séance | Date | Contenu |
 |---|---|---|
-| S1 | 8/01 | cahier des charges, backlog, dépôt, Kanban, CI, diagrammes de cadrage, premières stories |
+| S1 | 8/01 | rattrapage Git, backlog, distribution des stories, diagrammes de cadrage, mini-leçon Doxygen, premier test |
 | S2 | 15/01 | stories du sprint 1, revue R1 ; **fin du sprint 1**, rétrospective |
 | S3 | 19/01 | US-05, US-06, US-11 |
 | S3 bis | 22/01 | US-13 : threads, mutex, sémaphore observés et expliqués |

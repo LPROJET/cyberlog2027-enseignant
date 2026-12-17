@@ -19,7 +19,7 @@ Les étapes 1 à 5 se font **chez toi, sur ton poste** ; les étapes 6 à 10 se 
 ## 3. Publier les dépôts 2027, puis créer ceux des groupes (45 min)
 
 - [ ] Publier `cyberlog2027-correction` (privé) et `cyberlog2027-etudiant` avec les zips (partie B de la section 4 du récapitulatif). Cocher *Template repository* sur le dépôt étudiant.
-- [ ] Sur GitHub, dans `LPROJET`, créer `cyberlog2027-g1` et `cyberlog2027-g2` à partir du modèle `cyberlog2027-etudiant` (**Use this template**, case **Include all branches** cochée : les branches `fourni/` et `bonus/` sont nécessaires).
+- [ ] Sur GitHub, dans `LPROJET`, créer `cyberlog2027-g1` et `cyberlog2027-g2` **vides**, puis y pousser les branches du dépôt `cyberlog2027-etudiant` : `git push g1 --all` et `git push g2 --all` (sans `--tags`, sans `--force`) ; les branches `fourni/` et `bonus/` sont nécessaires.
 - [ ] Vérifier que `.github/workflows/ci.yml` et `release.yml` sont présents dans les dépôts de groupe.
 - Résultat attendu : les deux dépôts contiennent `CMakeLists.txt`, le dossier `tests`, le dossier `docs` et les 5 branches `fourni/` et `bonus/`.
 - Pourquoi c'est toi qui les crées : c'est une étape où une erreur bloque tous les étudiants ; mieux vaut qu'elle soit faite une seule fois, par toi, avant.
@@ -82,7 +82,7 @@ Je ne peux pas produire de captures de Visual Studio. Prends-les toi-même, avec
 - [ ] Les deux dépôts de groupes `cyberlog2027-g1` et `-g2` existent, avec leurs branches `fourni/` et `bonus/`.
 - [ ] Le modèle `cyberlog2027-etudiant` est marqué *Template repository*.
 - [ ] Les impressions sont prêtes.
-- [ ] Les étudiants ont reçu le guide Doxygen et le guide Git (à lire avant le 13/01).
+- [ ] Les étudiants ont reçu le guide Git (à lire avant le 5/01) ; le guide Doxygen sert à la mini-leçon de 15 min du 8/01.
 - [ ] Tu sais où est la liste des identifiants GitHub des étudiants.
 
 ## Si tu es en retard sur cette checklist

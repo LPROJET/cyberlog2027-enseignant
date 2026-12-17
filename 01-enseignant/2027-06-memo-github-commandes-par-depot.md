@@ -1,6 +1,6 @@
 # Mémo GitHub : commandes à copier, dépôt par dépôt, points de reprise et assistance
 
-*Document enseignant · à suivre dans l'ordre. Organisation supposée : **LPROJET** (remplace-la si besoin). Chaque archive `.zip` contient déjà l'historique Git (auteur `lanaflon`, sans co-auteur).*
+*Document enseignant · à suivre dans l'ordre. Organisation supposée : **LPROJET** (remplace-la si besoin). Le paquet `cyberlog2027-tout-LPROJET-17122026` contient chaque dépôt dans son dossier, avec son historique Git (auteur `lanaflon`, sans co-auteur). La **checklist avec les commandes** (`00-CHECKLIST-PUBLICATION-ET-PREPARATION`) reprend tout ce mémo dans l'ordre.*
 
 ## 0. Une seule fois
 
@@ -25,7 +25,7 @@ Puis sur GitHub : *Settings → General → Repository name* : ajouter `-2026`, 
 ## Principe commun pour chaque nouveau dépôt
 
 1. Sur GitHub : **New repository**, propriétaire `LPROJET`, **sans** README, sans `.gitignore`, sans licence (le dépôt doit être **vide**).
-2. Dans un terminal, après avoir dézippé l'archive :
+2. Dans un terminal, dans le dossier du dépôt (après avoir dézippé le paquet) :
 
 ```bash
 cd cyberlog2027-XXXX
@@ -41,7 +41,6 @@ Si `git status` n'affiche pas `nothing to commit, working tree clean`, ne publie
 Création : visibilité **Private**.
 
 ```bash
-unzip cyberlog2027-correction.zip
 cd cyberlog2027-correction
 git status
 git remote add origin https://github.com/LPROJET/cyberlog2027-correction.git
@@ -51,32 +50,31 @@ git push origin --all
 
 La dernière commande envoie aussi les trois autres branches : `evolution/poo-regles`, `bonus/docker-depart` et `bonus/docker-solution`.
 
-Vérification : 16 commits sur `main`, onglet *Actions* : la CI démarre ; la liste des branches en contient 4.
+Vérification : 19 commits sur `main`, onglet *Actions* : la CI démarre ; la liste des branches en contient 4.
 
 ## 2. `cyberlog2027-etudiant` (modèle)
 
-Création : visibilité **Public** (ou Private si l'organisation le permet pour un modèle). Ce dépôt a **10 branches** et une étiquette : il faut tout pousser.
+Création : visibilité **Public** (ou Private si l'organisation le permet pour un modèle). Ce dépôt a **10 branches** et une étiquette locale : on pousse les branches, pas l'étiquette.
 
 ```bash
-unzip cyberlog2027-etudiant.zip
 cd cyberlog2027-etudiant
 git status
 git remote add origin https://github.com/LPROJET/cyberlog2027-etudiant.git
 git push -u origin main
 git push origin --all
-git push origin --tags
 ```
+
+**Ne poussez pas l'étiquette** `v0.0.0` (`--tags`) : toute étiquette `v…` lance `release.yml`, dont la publication stricte échoue tant qu'il reste des tests en attente.
 
 Puis sur GitHub : *Settings → General* : cocher **Template repository**.
 
-Vérification : la liste *Branches* contient `main`, 3 branches `fourni/`, 2 `bonus/` et 4 `depart-seance-…` ; l'étiquette `v0.0.0` existe.
+Vérification : la liste *Branches* contient `main`, 3 branches `fourni/`, 2 `bonus/` et 4 `depart-seance-…` ; l'étiquette `v0.0.0` n'est pas poussée (`git ls-remote --tags origin` n'affiche rien).
 
 ## 3. `cyberlog2027-ressources` (public)
 
 Création : visibilité **Public**.
 
 ```bash
-unzip cyberlog2027-ressources.zip
 cd cyberlog2027-ressources
 git status
 git remote add origin https://github.com/LPROJET/cyberlog2027-ressources.git
@@ -90,7 +88,6 @@ Puis *Settings → Pages* : *Deploy from a branch*, branche `main`, dossier `/ (
 Création : visibilité **Private**. Ce dépôt contient les corrigés, les diagrammes complets, le dossier client et les cahiers de séance.
 
 ```bash
-unzip cyberlog2027-enseignant.zip
 cd cyberlog2027-enseignant
 git status
 git remote add origin https://github.com/LPROJET/cyberlog2027-enseignant.git
@@ -99,9 +96,21 @@ git push -u origin main
 
 Vérification : *Settings → General* en bas : la visibilité affiche **Private**. N'ajoute aucun collaborateur étudiant.
 
-## 5. Dépôts des groupes (à partir du modèle, **pas** avec `git push`)
+## 5. Dépôts des groupes (`git push gN --all`, sans étiquette)
 
-Sur la page de `cyberlog2027-etudiant` : **Use this template → Create a new repository**, propriétaire `LPROJET`, nom `cyberlog2027-g1`, cocher **Include all branches**. Recommencer avec `cyberlog2027-g2`. Puis, pour chacun : *Settings → Collaborators* : ajouter les étudiants du groupe.
+Créer `cyberlog2027-g1` et `cyberlog2027-g2` dans `LPROJET`, **vides** (ni README, ni `.gitignore`, ni licence). Puis, depuis le dossier `cyberlog2027-etudiant` :
+
+```bash
+git remote add g1 https://github.com/LPROJET/cyberlog2027-g1.git
+git remote add g2 https://github.com/LPROJET/cyberlog2027-g2.git
+git push g1 --all
+git push g2 --all
+git ls-remote --heads g1
+git ls-remote --tags g1
+git ls-remote --tags g2
+```
+
+Dix branches dans chaque dépôt ; les deux dernières commandes n'affichent **rien**. Jamais `--tags`, `--mirror` ni `--force`. Puis, pour chacun : *Settings → Collaborators* : ajouter les étudiants du groupe.
 
 Contrôle en console (n'importe où) :
 
@@ -112,7 +121,7 @@ git branch -a
 git log --oneline | head -3
 ```
 
-La liste doit montrer les branches `remotes/origin/fourni/…`, `bonus/…` et `depart-seance-…`. Sinon, le dépôt a été créé sans *Include all branches* : à supprimer et recréer.
+La liste doit montrer les branches `remotes/origin/fourni/…`, `bonus/…` et `depart-seance-…`.
 
 ## 6. Protéger `main` dans chaque dépôt de groupe
 
@@ -137,7 +146,7 @@ git fetch origin
 git branch -r
 ```
 
-La liste doit contenir `origin/depart-seance-…`. Si elle est vide ou si ces branches manquent, le dépôt a été créé sans *Include all branches* : prévenir l'enseignante.
+La liste doit contenir `origin/depart-seance-…`. Si elle est vide ou si ces branches manquent, le `git push gN --all` n'a pas été fait : le refaire depuis le dossier du dépôt modèle.
 
 **Cas A : il manque un seul fichier** (le plus simple, à préférer)
 
@@ -251,7 +260,7 @@ git shortlog -sn origin/main
 | « Push refusé » | `git status` | `git pull --rebase` puis `git push` |
 | « Conflit, je suis perdu » | `git diff --name-only --diff-filter=U` | résoudre fichier par fichier, ou `git merge --abort` pour repartir |
 | « Ça compile chez moi, pas en CI » | ouvrir le journal de l'étape rouge | exercice CI-7 du guide de l'intégration continue |
-| « Il manque les branches `fourni/…` » | `git branch -r` | dépôt recréé à partir du modèle, avec *Include all branches* |
+| « Il manque les branches `fourni/…` » | `git branch -r` | `git push gN --all` depuis le dépôt modèle |
 | « J'ai poussé un mot de passe ou une clé » | **ne pas** se contenter de supprimer le fichier | révoquer le secret **tout de suite** côté service, puis voir le groupe 6 du guide de référence |
 
 **Dernier recours pour remettre un groupe sur les rails** (à décider ensemble, au point de séance) : créer `reprise/seance-N` à partir du point de reprise (cas B), ouvrir une pull request vers `main`, la relire avec le binôme, puis *Squash and merge*. On ne force jamais `main` avec `git push --force` : la protection de branche l'interdit, et l'historique du groupe est lui aussi un livrable.

@@ -20,7 +20,7 @@ Le but : vérifier **du point de vue d'un étudiant** que tout ce qui est promis
 Avec le compte de test :
 
 - [ ] Ouvrir `cyberlog2027-g1` : il est accessible (sinon : l'invitation *Collaborators* n'est pas partie).
-- [ ] Vérifier la présence des branches `fourni/…`, `bonus/…` et `depart-seance-…` (liste *Branches*). Absentes : le dépôt a été créé **sans** *Include all branches* ; recréer.
+- [ ] Vérifier la présence des branches `fourni/…`, `bonus/…` et `depart-seance-…` (liste *Branches*). Absentes : le `git push g1 --all` n'a pas été fait ; le refaire (jamais `--force`, jamais `--tags`).
 - [ ] Cloner en console : `git clone https://github.com/LPROJET/cyberlog2027-g1.git`.
 
 ## 3. Compiler et tester (15 min)

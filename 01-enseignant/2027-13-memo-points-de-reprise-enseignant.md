@@ -125,7 +125,7 @@ Essayé : le dossier de travail revient à son état d'avant la fusion, 0 fichie
 
 ## 7. Mettre à jour un point de reprise
 
-Les dépôts des groupes sont créés par « Use this template » : ils reçoivent **une copie** des branches à cet instant. Si vous corrigez ensuite un point dans le dépôt étudiant, les dépôts des groupes **ne le reçoivent pas tout seuls**. Pour le republier dans un groupe :
+Les dépôts des groupes sont créés vides par l'enseignante, puis remplis par `git push gN --all` : ils reçoivent **une copie** des branches à cet instant. Si vous corrigez ensuite un point dans le dépôt étudiant, les dépôts des groupes **ne le reçoivent pas tout seuls**. Pour le republier dans un groupe :
 
 ```bash
 git push https://github.com/LPROJET/cyberlog2027-g1.git depart-seance-3:depart-seance-3
@@ -141,7 +141,7 @@ git push --force https://github.com/LPROJET/cyberlog2027-g1.git depart-seance-3:
 
 ## 8. Pièges
 
-- **« Include all branches » oublié** à la création du dépôt du groupe : les branches `fourni/…`, `bonus/…` et `depart-seance-…` ne sont pas copiées. Vérification dans le dépôt du groupe : `git branch -r` doit lister, en plus de `main`, les branches `origin/depart-seance-…`, `origin/fourni/…` et `origin/bonus/…`. Cette case est à cocher dans l'interface GitHub : je ne l'ai pas essayée.
+- **`git push gN --all` oublié** pour le dépôt du groupe : les branches `fourni/…`, `bonus/…` et `depart-seance-…` ne sont pas poussées. Vérification dans le dépôt du groupe : `git branch -r` doit lister, en plus de `main`, les branches `origin/depart-seance-…`, `origin/fourni/…` et `origin/bonus/…`. Le push a été essayé en local sur des dépôts nus ; pas sur GitHub.
 - **Point donné trop tôt ou trop gros** : `depart-seance-3bis` contient les solutions de US-05 et US-06. Donné à un binôme qui n'a pas essayé, il fait perdre l'exercice.
 - **Branche utilisée non notée** : le Scrum Master doit la noter, sinon la relecture ne sait pas ce qui est du binôme et ce qui vient du point.
 - **Tests encore rouges après reprise** : normal si une story reste à faire (par exemple 36 tests en échec après un cas B sur un projet dont la force brute est fausse). Un test « en attente » n'est pas un échec : il ne rend pas la CI rouge, mais la livraison stricte (`v…`) le refuse. Un point corrigé est vert seulement pour ce qu'il contient.
@@ -149,4 +149,4 @@ git push --force https://github.com/LPROJET/cyberlog2027-g1.git depart-seance-3:
 ## 9. Ce qui a été vérifié, ce qui ne l'a pas été
 
 - **Vérifié, sur le dépôt étudiant et des dépôts locaux :** le contenu et les nombres de tests des quatre points, la structure (un commit posé sur le squelette), les cas A à D, la restauration de fichiers avec compilation, la republication d'une branche avec et sans `--force`.
-- **Non vérifié :** tout ce qui se passe sur GitHub (la case « Include all branches », la protection de `main`, la visibilité des branches dans l'interface), les cas où plusieurs binômes reprennent un point en même temps, et l'usage sous Windows ou dans Visual Studio.
+- **Non vérifié :** tout ce qui se passe sur GitHub (le push vers GitHub, la protection de `main`, la visibilité des branches dans l'interface), les cas où plusieurs binômes reprennent un point en même temps, et l'usage sous Windows ou dans Visual Studio.

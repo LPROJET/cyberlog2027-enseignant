@@ -1,5 +1,8 @@
 # Guide pas à pas : du mardi 5 au vendredi 15 janvier 2027
 
+> **Remplacé le 17/12 par le guide pas à pas v5** (`guide-enseignante-pas-a-pas-v5`), qui couvre du 5/01 au 5/02, avec les mercredis, les fichiers à ouvrir et des commandes copiables. Ce guide reste pour mémoire : le déroulé de S1 y est ancien.
+
+
 *Document enseignant · lot 1 · tu découvres l'école, les étudiants, et tu débutes en C++, CMake, Visual Studio et Git : tout est donc écrit minute par minute, avec le résultat attendu à chaque étape et quoi faire si ça ne marche pas.*
 
 ## Comment lire ce guide
