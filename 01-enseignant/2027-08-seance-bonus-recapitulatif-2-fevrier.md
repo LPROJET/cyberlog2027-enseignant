@@ -75,8 +75,8 @@ git push -u origin evolution/poo-regles
 
 ```bash
 git switch evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g1.git evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g2.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g23b.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g14b.git evolution/poo-regles
 git switch main
 ```
 

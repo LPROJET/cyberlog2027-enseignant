@@ -38,9 +38,9 @@ Les droits d'administrateur, WSL2 sous Windows et le pare-feu du lycée sont les
 **Publier la branche de départ, après la séance du 2/02** (depuis le dossier du dépôt corrigé ; **vérifie l'identité des commits avant de publier dans `2027-2CIEL`**) :
 
 ```bash
-git push https://github.com/2027-2CIEL/cyberlog2027-g1.git bonus/docker-depart
-git push https://github.com/2027-2CIEL/cyberlog2027-g2.git bonus/docker-depart
-git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g1.git bonus/docker-depart
+git push https://github.com/2027-2CIEL/cyberlog2027-g23b.git bonus/docker-depart
+git push https://github.com/2027-2CIEL/cyberlog2027-g14b.git bonus/docker-depart
+git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g23b.git bonus/docker-depart
 ```
 
 **Ne publie pas** `bonus/docker-solution` avant la fin de la séance du 5/02.

@@ -21,7 +21,7 @@
 
 - Arriver 20 minutes avant. Vérifier que la salle a des postes avec Visual Studio 2022 ouvrable, Git installé, et un accès à GitHub.
 - Avoir imprimé le questionnaire de présentation (une feuille par étudiant) et la liste des étudiants de chaque groupe.
-- Ouvrir sur ton poste : la page GitHub de l'organisation `LPROJET`, les dépôts `cyberlog2027-g1` et `cyberlog2027-g2` (créés avant, voir la checklist), et le document « Description du projet ».
+- Ouvrir sur ton poste : la page GitHub de l'organisation `LPROJET`, les dépôts `cyberlog2027-g23b` et `cyberlog2027-g14b` (créés avant, voir la checklist), et le document « Description du projet ».
 
 ### Cours commun, 1 h, les deux groupes ensemble
 
@@ -69,8 +69,8 @@ Objectif : à la fin, chaque étudiant a cloné le dépôt, compilé, lancé les
 Tu dis : « On ouvre un dossier, pas un projet : Visual Studio comprend tout seul le fichier CMake. »
 
 1. Ouvrir Visual Studio 2022.
-2. Ouvrir un terminal (Git Bash ou terminal de Visual Studio), aller dans un dossier **local, hors OneDrive**, au chemin court (`cd C:\projets`), puis cloner : `git clone https://github.com/LPROJET/cyberlog2027-g1.git` (ou `g2`).
-3. Dans Visual Studio : *Fichier → Ouvrir → Dossier…* et choisir le dossier `cyberlog2027-g1`.
+2. Ouvrir un terminal (Git Bash ou terminal de Visual Studio), aller dans un dossier **local, hors OneDrive**, au chemin court (`cd C:\projets`), puis cloner : `git clone https://github.com/LPROJET/cyberlog2027-g23b.git` (ou `g14b`).
+3. Dans Visual Studio : *Fichier → Ouvrir → Dossier…* et choisir le dossier `cyberlog2027-g23b`.
 4. Attendre : la fenêtre **Sortie**, liste *CMake*, montre la progression. La première fois, c'est long (2 à 3 minutes).
    - Résultat attendu : à la fin, la fenêtre indique que la génération CMake est terminée.
 5. Choisir *x64-Release* dans la liste déroulante du haut.
@@ -193,9 +193,9 @@ Objectif : toutes les Pull Requests du sprint 1 sont relues et fusionnées, la r
 | Heure | Durée | Étape | Détail |
 |---|---|---|---|
 | 0:00 | 5 min | Accueil | Annonce le plan : codage, revue, rétrospective. |
-| 0:05 | 45 min | Codage | Chaque binôme finit sa story. B2 (G2) écrit le code de US-02, ses tests étant déjà écrits. |
+| 0:05 | 45 min | Codage | Chaque binôme finit sa story. B2 (G14B) écrit le code de US-02, ses tests étant déjà écrits. |
 | 0:50 | 10 min | Pause | |
-| 1:00 | 30 à 40 min | **Revue R1** | Un binôme à la fois : 5 min pour présenter sa Pull Request, 5 min pour le retour du binôme relecteur (anneau). Tu remplis la grille R1 (document à imprimer). G1 : 30 min ; G2 : 40 min. |
+| 1:00 | 30 à 40 min | **Revue R1** | Un binôme à la fois : 5 min pour présenter sa Pull Request, 5 min pour le retour du binôme relecteur (anneau). Tu remplis la grille R1 (document à imprimer). G23B : 30 min ; G14B : 40 min. |
 | 1:40 | 15 min | Rétrospective du sprint 1 | Trois colonnes : ce qui a bien marché, ce qui a moins bien marché, ce qu'on change. Tu remplis la grille de rétrospective. |
 | 1:55 | 5 min | Bilan | Annonce mardi 19/01 : cours commun sur threads, mutex et sémaphore, puis la séance S3. |
 
@@ -203,8 +203,8 @@ Objectif : toutes les Pull Requests du sprint 1 sont relues et fusionnées, la r
 
 | Groupe | Relectures |
 |---|---|
-| G1 | B1 relu par B2, B2 relu par B3, B3 relu par B1 |
-| G2 | B1 relu par B2, B2 relu par B3, B3 relu par B4, B4 relu par B1 |
+| G23B | B1 relu par B2, B2 relu par B3, B3 relu par B1 |
+| G14B | B1 relu par B2, B2 relu par B3, B3 relu par B4, B4 relu par B1 |
 
 **Tu dis, au début de la revue** : « Ce n'est pas une note. C'est un entraînement à la soutenance : montrer ce qu'on a fait et expliquer pourquoi. »
 

@@ -99,8 +99,8 @@ gh repo create LPROJET/cyberlog2027-correction --private
 gh repo create LPROJET/cyberlog2027-enseignant --private
 gh repo create LPROJET/cyberlog2027-etudiant --public
 gh repo create LPROJET/cyberlog2027-ressources --public
-gh repo create LPROJET/cyberlog2027-g1 --private
-gh repo create LPROJET/cyberlog2027-g2 --private
+gh repo create LPROJET/cyberlog2027-g23b --private
+gh repo create LPROJET/cyberlog2027-g14b --private
 ```
 
 - [ ] Vérifier que chacun est vide et a la bonne visibilité :
@@ -175,19 +175,19 @@ gh repo view LPROJET/cyberlog2027-enseignant --json visibility --jq .visibility
 
 - [ ] La dernière commande affiche `PRIVATE`. Aucun étudiant ni collaborateur étudiant.
 
-## 5. Dépôts des groupes `cyberlog2027-g1` et `cyberlog2027-g2`
+## 5. Dépôts des groupes `cyberlog2027-g23b` et `cyberlog2027-g14b`
 
 Ils ont été créés vides à l'étape 3. On y pousse les branches du dépôt modèle, **sans étiquette**.
 
 ```bash
 cd ~/cyberlog2027/cyberlog2027-tout-LPROJET-17122026/cyberlog2027-etudiant
-git remote add g1 https://github.com/LPROJET/cyberlog2027-g1.git
-git remote add g2 https://github.com/LPROJET/cyberlog2027-g2.git
-git push g1 --all
-git push g2 --all
-git ls-remote --heads g1
-git ls-remote --tags g1
-git ls-remote --tags g2
+git remote add g23b https://github.com/LPROJET/cyberlog2027-g23b.git
+git remote add g14b https://github.com/LPROJET/cyberlog2027-g14b.git
+git push g23b --all
+git push g14b --all
+git ls-remote --heads g23b
+git ls-remote --tags g23b
+git ls-remote --tags g14b
 ```
 
 - [ ] 10 branches dans chacun ; les deux `--tags` n'affichent **rien**.
@@ -195,19 +195,19 @@ git ls-remote --tags g2
 
 ```bash
 cd ~/cyberlog2027
-git clone https://github.com/LPROJET/cyberlog2027-g1.git essai-g1
-cd essai-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git essai-g23b
+cd essai-g23b
 git branch -a
 git log --oneline | head -3
 ```
 
 - [ ] Le fichier `.github/workflows/ci.yml` est bien là : *Actions* s'exécute sur Ubuntu et Windows.
 
-**Ajouter les étudiants** (droit d'écriture) : G1 = 6 étudiants (3 binômes), G2 = 8 étudiants (4 binômes). Remplace `LOGIN` par l'identifiant GitHub de chacun (les étudiants sont déjà membres de l'organisation ; pour les lister : `gh api orgs/LPROJET/members --jq '.[].login'`) :
+**Ajouter les étudiants** (droit d'écriture) : G23B = 6 étudiants (3 binômes), G14B = 8 étudiants (4 binômes). Remplace `LOGIN` par l'identifiant GitHub de chacun (les étudiants sont déjà membres de l'organisation ; pour les lister : `gh api orgs/LPROJET/members --jq '.[].login'`) :
 
 ```bash
-gh api -X PUT repos/LPROJET/cyberlog2027-g1/collaborators/LOGIN -f permission=push
-gh api -X PUT repos/LPROJET/cyberlog2027-g2/collaborators/LOGIN -f permission=push
+gh api -X PUT repos/LPROJET/cyberlog2027-g23b/collaborators/LOGIN -f permission=push
+gh api -X PUT repos/LPROJET/cyberlog2027-g14b/collaborators/LOGIN -f permission=push
 ```
 
 L'étudiant reçoit une invitation par e-mail : il doit l'accepter (tu le vérifies à l'écran le 5/01). À faire **avant le 5/01**. Dans le navigateur : *Settings → Collaborators → Add people*.
@@ -218,7 +218,7 @@ L'étudiant reçoit une invitation par e-mail : il doit l'accepter (tu le vérif
 - [ ] Faire une **pull request d'essai** (répétition à blanc, document `2027-04`) : les noms des vérifications n'apparaissent qu'après une première exécution de la CI. Pour l'ouvrir :
 
 ```bash
-cd ~/cyberlog2027/essai-g1
+cd ~/cyberlog2027/essai-g23b
 git switch -c essai/pr-test
 git commit --allow-empty -m "chore: pull request d'essai"
 git push -u origin essai/pr-test
@@ -236,8 +236,8 @@ gh pr close essai/pr-test --delete-branch
 - [ ] Suivre une exécution de la CI :
 
 ```bash
-gh run list -R LPROJET/cyberlog2027-g1 --limit 5
-gh run watch -R LPROJET/cyberlog2027-g1
+gh run list -R LPROJET/cyberlog2027-g23b --limit 5
+gh run watch -R LPROJET/cyberlog2027-g23b
 ```
 
 - [ ] `release.yml` se déclenche sur les étiquettes `v*` : **ne jamais pousser d'étiquette** dans un dépôt de groupe. Pour l'essayer, utilise un dépôt de test, jamais celui des étudiants.
@@ -283,12 +283,12 @@ Puis sur GitHub : *Settings → General → Repository name* : ajouter `-2026`, 
 
 ```bash
 cd ~/cyberlog2027
-git clone https://github.com/LPROJET/cyberlog2027-g1.git travail-g1
-git clone https://github.com/LPROJET/cyberlog2027-g2.git travail-g2
-cd travail-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git travail-g23b
+git clone https://github.com/LPROJET/cyberlog2027-g14b.git travail-g14b
+cd travail-g23b
 git config user.name "lanaflon"
 git config user.email "lanaflon@users.noreply.github.com"
-cd ../travail-g2
+cd ../travail-g14b
 git config user.name "lanaflon"
 git config user.email "lanaflon@users.noreply.github.com"
 ```
@@ -306,45 +306,45 @@ Ces commandes se tapent **depuis le dossier du dépôt corrigé** (`cyberlog2027
 ```bash
 cd ~/cyberlog2027/cyberlog2027-tout-LPROJET-17122026/cyberlog2027-correction
 git switch evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g1.git evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g2.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g23b.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g14b.git evolution/poo-regles
 git switch main
 ```
 
 Vérification :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git evolution/poo-regles
-git ls-remote https://github.com/LPROJET/cyberlog2027-g2.git evolution/poo-regles
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git evolution/poo-regles
+git ls-remote https://github.com/LPROJET/cyberlog2027-g14b.git evolution/poo-regles
 ```
 
 **Départ de la séance Docker** (après le 2/02, avant le 5/02)
 
 ```bash
 cd ~/cyberlog2027/cyberlog2027-tout-LPROJET-17122026/cyberlog2027-correction
-git push https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-depart
-git push https://github.com/LPROJET/cyberlog2027-g2.git bonus/docker-depart
+git push https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-depart
+git push https://github.com/LPROJET/cyberlog2027-g14b.git bonus/docker-depart
 ```
 
 Vérification :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-depart
-git ls-remote https://github.com/LPROJET/cyberlog2027-g2.git bonus/docker-depart
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-depart
+git ls-remote https://github.com/LPROJET/cyberlog2027-g14b.git bonus/docker-depart
 ```
 
 **Solution Docker** (après la séance du 5/02, **pas avant**)
 
 ```bash
 cd ~/cyberlog2027/cyberlog2027-tout-LPROJET-17122026/cyberlog2027-correction
-git push https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-solution
-git push https://github.com/LPROJET/cyberlog2027-g2.git bonus/docker-solution
+git push https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-solution
+git push https://github.com/LPROJET/cyberlog2027-g14b.git bonus/docker-solution
 ```
 
 Vérification :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-solution
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-solution
 ```
 
 **Corrigé complet** (après les notes rendues, **pas avant**)
@@ -352,15 +352,15 @@ git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-soluti
 ```bash
 cd ~/cyberlog2027/cyberlog2027-tout-LPROJET-17122026/cyberlog2027-correction
 git switch main
-git push https://github.com/LPROJET/cyberlog2027-g1.git main:corrige-complet
-git push https://github.com/LPROJET/cyberlog2027-g2.git main:corrige-complet
+git push https://github.com/LPROJET/cyberlog2027-g23b.git main:corrige-complet
+git push https://github.com/LPROJET/cyberlog2027-g14b.git main:corrige-complet
 ```
 
 Vérification :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git corrige-complet
-git ls-remote https://github.com/LPROJET/cyberlog2027-g2.git corrige-complet
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git corrige-complet
+git ls-remote https://github.com/LPROJET/cyberlog2027-g14b.git corrige-complet
 ```
 
 Donner le point de reprise d'une story à un binôme (cahier de séance, section « Donner le corrigé ») : le corrigé d'une story ne se donne qu'après discussion au point de séance.

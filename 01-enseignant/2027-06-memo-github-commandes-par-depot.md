@@ -98,16 +98,16 @@ Vérification : *Settings → General* en bas : la visibilité affiche **Private
 
 ## 5. Dépôts des groupes (`git push gN --all`, sans étiquette)
 
-Créer `cyberlog2027-g1` et `cyberlog2027-g2` dans `LPROJET`, **vides** (ni README, ni `.gitignore`, ni licence). Puis, depuis le dossier `cyberlog2027-etudiant` :
+Créer `cyberlog2027-g23b` et `cyberlog2027-g14b` dans `LPROJET`, **vides** (ni README, ni `.gitignore`, ni licence). Puis, depuis le dossier `cyberlog2027-etudiant` :
 
 ```bash
-git remote add g1 https://github.com/LPROJET/cyberlog2027-g1.git
-git remote add g2 https://github.com/LPROJET/cyberlog2027-g2.git
-git push g1 --all
-git push g2 --all
-git ls-remote --heads g1
-git ls-remote --tags g1
-git ls-remote --tags g2
+git remote add g23b https://github.com/LPROJET/cyberlog2027-g23b.git
+git remote add g14b https://github.com/LPROJET/cyberlog2027-g14b.git
+git push g23b --all
+git push g14b --all
+git ls-remote --heads g23b
+git ls-remote --tags g23b
+git ls-remote --tags g14b
 ```
 
 Dix branches dans chaque dépôt ; les deux dernières commandes n'affichent **rien**. Jamais `--tags`, `--mirror` ni `--force`. Puis, pour chacun : *Settings → Collaborators* : ajouter les étudiants du groupe.
@@ -115,8 +115,8 @@ Dix branches dans chaque dépôt ; les deux dernières commandes n'affichent **r
 Contrôle en console (n'importe où) :
 
 ```bash
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 git branch -a
 git log --oneline | head -3
 ```
@@ -210,8 +210,8 @@ git log --oneline origin/main..origin/depart-seance-3
 **Voir où en est un groupe (sans rien toucher chez eux)**
 
 ```bash
-git clone https://github.com/LPROJET/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/LPROJET/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 git fetch --all
 git branch -r
 git log --oneline --graph --all -15
@@ -222,13 +222,13 @@ git log --oneline --graph --all -15
 ```bash
 git log --oneline origin/main..origin/feature/us-05-hors-horaires
 git diff --stat origin/main...origin/feature/us-05-hors-horaires
-git worktree add ../g1-us05 origin/feature/us-05-hors-horaires
-cd ../g1-us05
+git worktree add ../g23b-us05 origin/feature/us-05-hors-horaires
+cd ../g23b-us05
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 cd ..
-git worktree remove --force g1-us05
+git worktree remove --force g23b-us05
 ```
 
 `git worktree` ouvre la branche dans un **second dossier** : ton dossier principal reste intact.
@@ -377,15 +377,15 @@ git push -u origin reprise/us-03
 
 ```bash
 git switch evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g1.git evolution/poo-regles
-git push https://github.com/LPROJET/cyberlog2027-g2.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g23b.git evolution/poo-regles
+git push https://github.com/LPROJET/cyberlog2027-g14b.git evolution/poo-regles
 git switch main
 ```
 
 Vérification (n'importe où) :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git evolution/poo-regles
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git evolution/poo-regles
 ```
 
 Une ligne avec un numéro de commit doit s'afficher. Les étudiants suivent ensuite la section 10 du mémo étudiant. Seule `main` est protégée dans les dépôts des groupes : la nouvelle branche n'est pas bloquée.

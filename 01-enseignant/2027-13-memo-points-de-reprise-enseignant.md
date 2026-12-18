@@ -42,13 +42,13 @@ Qui est concerné (d'après la répartition du projet) :
 
 | Groupe | Binôme | Stories du sprint 1 | Stories du sprint 2 |
 |---|---|---|---|
-| G1 | B1 | US-01, US-02 | US-06 |
-| G1 | B2 | US-03 | US-11, US-13 |
-| G1 | B3 | US-04, US-10 | US-05, US-14 |
-| G2 | B1 | US-01 | US-06 |
-| G2 | B2 | US-02 | US-05 |
-| G2 | B3 | US-03 | US-11 |
-| G2 | B4 | US-04, US-10 | US-13, US-14 |
+| G23B | B1 | US-01, US-02 | US-06 |
+| G23B | B2 | US-03 | US-11, US-13 |
+| G23B | B3 | US-04, US-10 | US-05, US-14 |
+| G14B | B1 | US-01 | US-06 |
+| G14B | B2 | US-02 | US-05 |
+| G14B | B3 | US-03 | US-11 |
+| G14B | B4 | US-04, US-10 | US-13, US-14 |
 
 Les stories du sprint 2 supposent celles du sprint 1 : le retard d'un binôme sur US-01 à US-04 touche d'abord le binôme qui doit en dépendre.
 
@@ -128,13 +128,13 @@ Essayé : le dossier de travail revient à son état d'avant la fusion, 0 fichie
 Les dépôts des groupes sont créés vides par l'enseignante, puis remplis par `git push gN --all` : ils reçoivent **une copie** des branches à cet instant. Si vous corrigez ensuite un point dans le dépôt étudiant, les dépôts des groupes **ne le reçoivent pas tout seuls**. Pour le republier dans un groupe :
 
 ```bash
-git push https://github.com/LPROJET/cyberlog2027-g1.git depart-seance-3:depart-seance-3
+git push https://github.com/LPROJET/cyberlog2027-g23b.git depart-seance-3:depart-seance-3
 ```
 
 Essayé sur un dépôt local : si la branche reconstruite n'est pas un descendant de l'ancienne (c'est le cas quand on refabrique le point), Git répond `! [rejected] … (non-fast-forward)`. Il faut alors **forcer, pour cette seule branche** :
 
 ```bash
-git push --force https://github.com/LPROJET/cyberlog2027-g1.git depart-seance-3:depart-seance-3
+git push --force https://github.com/LPROJET/cyberlog2027-g23b.git depart-seance-3:depart-seance-3
 ```
 
 À éviter une fois que des binômes ont déjà créé une branche à partir de l'ancien point : leur branche garderait l'ancien historique. En cas de doute, publiez le point corrigé sous un **nouveau nom** (`depart-seance-3-v2`) et prévenez les groupes.

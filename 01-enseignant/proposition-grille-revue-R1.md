@@ -37,7 +37,7 @@ Un point fort observé + une chose à faire avant le 19/01.
 | B1 | | | |
 | B2 | | | |
 | B3 | | | |
-| B4 (G2 seulement) | | | |
+| B4 (G14B seulement) | | | |
 
 ## Après la revue
 

@@ -12,7 +12,7 @@
 
 ## Avant le premier passage
 
-- [ ] Feuilles de passage affichées (G1 : 6 étudiants, 60 min ; G2 : 8 étudiants, 80 min, à ajuster)
+- [ ] Feuilles de passage affichées (G23B : 6 étudiants, 60 min ; G14B : 8 étudiants, 80 min, à ajuster)
 - [ ] Grilles de soutenance imprimées (1 par étudiant)
 - [ ] Poste prêt : `cyberlog`, `serveur`, `client`, `rafale`, dépôt du groupe ouvert
 - [ ] Chronomètre
@@ -100,11 +100,11 @@
 À faire **après** les soutenances du 29/01 et après la dernière note : le corrigé complet, avec tout son historique, est publié sur une branche de chaque dépôt de groupe. Depuis le dossier du dépôt corrigé (`cyberlog2027-correction`, branche `main`) :
 
 ```bash
-git push https://github.com/LPROJET/cyberlog2027-g1.git main:corrige-complet
-git push https://github.com/LPROJET/cyberlog2027-g2.git main:corrige-complet
+git push https://github.com/LPROJET/cyberlog2027-g23b.git main:corrige-complet
+git push https://github.com/LPROJET/cyberlog2027-g14b.git main:corrige-complet
 ```
 
-Vérification : `git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git corrige-complet` affiche une ligne avec un numéro de commit. Les étudiants le lisent avec :
+Vérification : `git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git corrige-complet` affiche une ligne avec un numéro de commit. Les étudiants le lisent avec :
 
 ```bash
 git fetch origin

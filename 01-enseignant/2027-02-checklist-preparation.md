@@ -19,14 +19,14 @@ Les étapes 1 à 5 se font **chez toi, sur ton poste** ; les étapes 6 à 10 se 
 ## 3. Publier les dépôts 2027, puis créer ceux des groupes (45 min)
 
 - [ ] Publier `cyberlog2027-correction` (privé) et `cyberlog2027-etudiant` avec les zips (partie B de la section 4 du récapitulatif). Cocher *Template repository* sur le dépôt étudiant.
-- [ ] Sur GitHub, dans `LPROJET`, créer `cyberlog2027-g1` et `cyberlog2027-g2` **vides**, puis y pousser les branches du dépôt `cyberlog2027-etudiant` : `git push g1 --all` et `git push g2 --all` (sans `--tags`, sans `--force`) ; les branches `fourni/` et `bonus/` sont nécessaires.
+- [ ] Sur GitHub, dans `LPROJET`, créer `cyberlog2027-g23b` et `cyberlog2027-g14b` **vides**, puis y pousser les branches du dépôt `cyberlog2027-etudiant` : `git push g23b --all` et `git push g14b --all` (sans `--tags`, sans `--force`) ; les branches `fourni/` et `bonus/` sont nécessaires.
 - [ ] Vérifier que `.github/workflows/ci.yml` et `release.yml` sont présents dans les dépôts de groupe.
 - Résultat attendu : les deux dépôts contiennent `CMakeLists.txt`, le dossier `tests`, le dossier `docs` et les 5 branches `fourni/` et `bonus/`.
 - Pourquoi c'est toi qui les crées : c'est une étape où une erreur bloque tous les étudiants ; mieux vaut qu'elle soit faite une seule fois, par toi, avant.
 
 ## 4. Vérifier la CI (20 min)
 
-- [ ] Ouvrir l'onglet **Actions** du dépôt `cyberlog2027-g1`.
+- [ ] Ouvrir l'onglet **Actions** du dépôt `cyberlog2027-g23b`.
 - [ ] Lancer le workflow `ci.yml` manuellement s'il n'a pas démarré (**Run workflow**), ou pousser un petit commit.
 - Résultat attendu : la compilation Linux et Windows est verte. **Les tests sont rouges : c'est voulu** (38 tests « à trous » ou code à écrire). Si la CI affiche une erreur de compilation, c'est un vrai problème.
 - Le job *Documentation* (Doxygen) n'a jamais été exécuté avant : s'il affiche des avertissements, note-les, ils ne bloquent rien.
@@ -44,7 +44,7 @@ Les étapes 1 à 5 se font **chez toi, sur ton poste** ; les étapes 6 à 10 se 
 L'objectif est de trouver les problèmes avant les étudiants. Ouvre ce document et suis exactement le jour 1 du guide pas à pas.
 
 - [ ] Ouvrir Visual Studio 2022.
-- [ ] Cloner en console : `cd C:\projets` puis `git clone https://github.com/LPROJET/cyberlog2027-g1.git`, puis *Fichier → Ouvrir → Dossier…* dans Visual Studio.
+- [ ] Cloner en console : `cd C:\projets` puis `git clone https://github.com/LPROJET/cyberlog2027-g23b.git`, puis *Fichier → Ouvrir → Dossier…* dans Visual Studio.
 - [ ] Choisir *x64-Release*, puis *Générer → Tout générer*.
 - Résultat attendu : compilation sans erreur.
 - [ ] Dans le terminal : `out\build\x64-Release\tests_unitaires.exe Demo`.
@@ -79,7 +79,7 @@ Je ne peux pas produire de captures de Visual Studio. Prends-les toi-même, avec
 
 ## 10. Dernières vérifications (la veille)
 
-- [ ] Les deux dépôts de groupes `cyberlog2027-g1` et `-g2` existent, avec leurs branches `fourni/` et `bonus/`.
+- [ ] Les deux dépôts de groupes `cyberlog2027-g23b` et `-g14b` existent, avec leurs branches `fourni/` et `bonus/`.
 - [ ] Le modèle `cyberlog2027-etudiant` est marqué *Template repository*.
 - [ ] Les impressions sont prêtes.
 - [ ] Les étudiants ont reçu le guide Git (à lire avant le 5/01) ; le guide Doxygen sert à la mini-leçon de 15 min du 8/01.

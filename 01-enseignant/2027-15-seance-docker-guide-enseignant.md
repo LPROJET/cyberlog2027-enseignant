@@ -34,22 +34,22 @@ Cette séance ne suppose pas la précédente : un étudiant peut venir le 5 sans
 Depuis le dossier du dépôt corrigé (où la branche existe en local) :
 
 ```bash
-git push https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-depart
-git push https://github.com/LPROJET/cyberlog2027-g2.git bonus/docker-depart
+git push https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-depart
+git push https://github.com/LPROJET/cyberlog2027-g14b.git bonus/docker-depart
 ```
 
 Vérification :
 
 ```bash
-git ls-remote https://github.com/LPROJET/cyberlog2027-g1.git bonus/docker-depart
-git ls-remote https://github.com/LPROJET/cyberlog2027-g2.git bonus/docker-depart
+git ls-remote https://github.com/LPROJET/cyberlog2027-g23b.git bonus/docker-depart
+git ls-remote https://github.com/LPROJET/cyberlog2027-g14b.git bonus/docker-depart
 ```
 
 Une ligne avec un numéro de commit doit s'afficher pour chacun. Seule `main` est protégée dans les dépôts des groupes : la nouvelle branche n'est pas bloquée.
 
 **Ne publiez pas** `bonus/docker-solution` avant la fin de la séance. Après, vous pouvez la publier de la même façon pour que chacun compare.
 
-Chaque binôme crée sa propre branche : `feature/docker-g1-b2` (groupe et binôme), pour que deux binômes d'un même dépôt ne se marchent pas dessus.
+Chaque binôme crée sa propre branche : `feature/docker-g23b-b2` (groupe et binôme), pour que deux binômes d'un même dépôt ne se marchent pas dessus.
 
 ## 4. Déroulement
 

@@ -1,6 +1,6 @@
 # Jeu de rôle « le guichet » : les sockets en 20 minutes (mardi 26/01, cours commun)
 
-*Document enseignant. Se joue **sans ordinateur et sans Internet**, avec 14 étudiants (G1 + G2) dans la salle, après le cours « sockets » et avant la séance S4. Matériel : papier, feutres, 4 chaises, un tableau.*
+*Document enseignant. Se joue **sans ordinateur et sans Internet**, avec 14 étudiants (G23B + G14B) dans la salle, après le cours « sockets » et avant la séance S4. Matériel : papier, feutres, 4 chaises, un tableau.*
 
 ## Idée
 

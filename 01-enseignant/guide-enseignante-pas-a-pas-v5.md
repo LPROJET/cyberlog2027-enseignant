@@ -19,7 +19,7 @@
 
 | Date | Créneau | Contenu | Fichiers enseignant principaux | Commandes clés | Supports |
 |---|---|---|---|---|---|
-| Mar. 5/01 | Cours 1 h + séance 2 h | Présentation ; VS, Git, GitHub, TDD, **choix des binômes** | checklist, répétition à blanc, mémo CMake | `git push g1 --all`, `git clone`, `git switch -c` | prêts |
+| Mar. 5/01 | Cours 1 h + séance 2 h | Présentation ; VS, Git, GitHub, TDD, **choix des binômes** | checklist, répétition à blanc, mémo CMake | `git push g23b --all`, `git clone`, `git switch -c` | prêts |
 | Mer. 6/01 | Accomp. 1 h | Scrum récapitulatif | supports du 6/01 | aucune | prêts |
 | Ven. 8/01 | S1 2 h | Lancement, stories, Doxygen, premier test | cahier S1, guides binômes | dossier de travail, branches `feature/` | prêts |
 | Mer. 13/01 | Accomp. 1 h | Programmation concurrente | supports du 13/01 | aucune | prêts |
@@ -59,12 +59,12 @@
 **Commandes, avant le 5/01 (une fois, depuis le dépôt `cyberlog2027-etudiant`)**
 
 ```bash
-git remote add g1 https://github.com/2027-2CIEL/cyberlog2027-g1.git
-git remote add g2 https://github.com/2027-2CIEL/cyberlog2027-g2.git
-git push g1 --all
-git push g2 --all
-git ls-remote --heads g1
-git ls-remote --tags g1
+git remote add g23b https://github.com/2027-2CIEL/cyberlog2027-g23b.git
+git remote add g14b https://github.com/2027-2CIEL/cyberlog2027-g14b.git
+git push g23b --all
+git push g14b --all
+git ls-remote --heads g23b
+git ls-remote --tags g23b
 ```
 
 Les deux dépôts doivent être **vides** avant le premier `push`. On pousse seulement les branches : **jamais** `--tags`, `--mirror` ni `--force` (une étiquette `v…` lance la publication, qui échoue tant que des tests sont en attente). La dernière commande doit ne rien afficher. La liste des branches doit en contenir 10 : `main`, 3 `fourni/`, 2 `bonus/`, 4 `depart-seance-`.
@@ -78,7 +78,7 @@ Les deux dépôts doivent être **vides** avant le premier `push`. On pousse seu
 
 - Arriver 20 minutes avant. Vérifier que la salle a des postes avec Visual Studio 2022 ouvrable, Git installé, et un accès à GitHub.
 - Avoir imprimé le questionnaire de présentation (une feuille par étudiant) et la liste des étudiants de chaque groupe.
-- Ouvrir sur ton poste : la page GitHub de l'organisation `2027-2CIEL`, les dépôts `cyberlog2027-g1` et `cyberlog2027-g2` (créés avant, voir la checklist), et le document « Description du projet ».
+- Ouvrir sur ton poste : la page GitHub de l'organisation `2027-2CIEL`, les dépôts `cyberlog2027-g23b` et `cyberlog2027-g14b` (créés avant, voir la checklist), et le document « Description du projet ».
 
 ### Cours commun, 1 h, les deux groupes ensemble
 
@@ -126,8 +126,8 @@ Objectif : à la fin, chaque étudiant a cloné le dépôt, compilé, lancé les
 Tu dis : « On ouvre un dossier, pas un projet : Visual Studio comprend tout seul le fichier CMake. »
 
 1. Ouvrir Visual Studio 2022.
-2. Ouvrir un terminal (Git Bash ou terminal de Visual Studio), aller dans un dossier **local, hors OneDrive**, au chemin court (`cd C:\projets`), puis cloner : `git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git` (ou `g2`).
-3. Dans Visual Studio : *Fichier → Ouvrir → Dossier…* et choisir le dossier `cyberlog2027-g1`.
+2. Ouvrir un terminal (Git Bash ou terminal de Visual Studio), aller dans un dossier **local, hors OneDrive**, au chemin court (`cd C:\projets`), puis cloner : `git clone https://github.com/2027-2CIEL/cyberlog2027-g23b.git` (ou `g14b`).
+3. Dans Visual Studio : *Fichier → Ouvrir → Dossier…* et choisir le dossier `cyberlog2027-g23b`.
 4. Attendre : la fenêtre **Sortie**, liste *CMake*, montre la progression. La première fois, c'est long (2 à 3 minutes).
    - Résultat attendu : à la fin, la fenêtre indique que la génération CMake est terminée.
 5. Choisir *x64-Release* dans la liste déroulante du haut.
@@ -201,7 +201,7 @@ Chaque étudiant note **deux choix avec une raison**. Tu valides et tu ajustes, 
 
 - Pour chaque étudiant : écris sur la liste le niveau et une remarque (« à l'aise », « hésite »).
 - Note les problèmes techniques rencontrés : ils alimenteront la checklist de vendredi.
-- Note la composition définitive des binômes sur la feuille de rotation du Scrum Master (`feuille-rotation-scrum-master-g1` ou `g2`).
+- Note la composition définitive des binômes sur la feuille de rotation du Scrum Master (`feuille-rotation-scrum-master-g23b` ou `g14b`).
 
 ## Jour 2 : mercredi 6 janvier (accompagnement, 1 h par groupe)
 
@@ -244,10 +244,10 @@ Tu dis : « Rien n'est noté aujourd'hui. Vous gardez la fiche pendant tout le p
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
-| `cahier-g1-s1` ou `cahier-g2-s1` | 12-cahiers-de-seance | déroulé, tableau d'avancement, **missions et corrigés par binôme**, commandes pour donner un corrigé |
-| `guide-g1-b1` … `guide-g2-b4` | 02-guides-binomes | ce que chaque binôme doit faire, sur quelle branche, qui relit |
-| `suivi-g1-b1` … `suivi-g2-b4` | 02-guides-binomes | fiche de suivi de chaque binôme |
-| `recapitulatif-livrables-groupe1` ou `groupe2` | 13-recapitulatifs | ce que tu dois trouver sur GitHub, dans le code, dans les documents |
+| `cahier-g23b-s1` ou `cahier-g14b-s1` | 12-cahiers-de-seance | déroulé, tableau d'avancement, **missions et corrigés par binôme**, commandes pour donner un corrigé |
+| `guide-g23b-b1` … `guide-g14b-b4` | 02-guides-binomes | ce que chaque binôme doit faire, sur quelle branche, qui relit |
+| `suivi-g23b-b1` … `suivi-g14b-b4` | 02-guides-binomes | fiche de suivi de chaque binôme |
+| `recapitulatif-livrables-g23b` ou `g14b` | 13-recapitulatifs | ce que tu dois trouver sur GitHub, dans le code, dans les documents |
 | `guide-doxygen`, `guide-ecrire-des-tests`, `guide-branches-et-todo` | 04-cours | mini-leçon Doxygen, premier test, branches |
 | `docs/stories/US-xx`, `docs/04-backlog.md` | dépôt du groupe | fiches des stories et backlog |
 | `backlog-cyberlog-2027-timeperformance.xlsx` | 08-planification | suivi du backlog dans Time Performance |
@@ -256,8 +256,8 @@ Tu dis : « Rien n'est noté aujourd'hui. Vous gardez la fiche pendant tout le p
 **Commandes enseignante, une fois (dossier de travail du groupe)**
 
 ```bash
-git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/2027-2CIEL/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 git config user.name "svetlanapoplavskaya-collab"
 git config user.email "366960618+svetlanapoplavskaya-collab@users.noreply.github.com"
 git remote add correction https://github.com/LPROJET/cyberlog2027-correction.git
@@ -265,7 +265,7 @@ git fetch correction
 git remote -v
 ```
 
-Remplace `g1` par `g2` pour l'autre groupe. Le dépôt de correction est **privé** et reste dans `LPROJET` : ne le mets jamais dans `2027-2CIEL`, et ne laisse pas ce dossier sur un poste que les étudiants utilisent. Pendant la séance, pour voir où en est le groupe : `git fetch --all`, `git log --oneline --graph --all -15`.
+Remplace `g23b` par `g14b` pour l'autre groupe. Le dépôt de correction est **privé** et reste dans `LPROJET` : ne le mets jamais dans `2027-2CIEL`, et ne laisse pas ce dossier sur un poste que les étudiants utilisent. Pendant la séance, pour voir où en est le groupe : `git fetch --all`, `git log --oneline --graph --all -15`.
 
 **Commandes des étudiants (une story, un binôme)**
 
@@ -357,17 +357,17 @@ Annonce : « Mardi 19/01, on retrouve ces notions dans le code, en C++. Vendredi
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
-| `cahier-g1-s2` ou `cahier-g2-s2` | 12-cahiers-de-seance | déroulé, missions, corrigés, **commandes pour donner un corrigé** (US-01 à US-04, US-10) |
+| `cahier-g23b-s2` ou `cahier-g14b-s2` | 12-cahiers-de-seance | déroulé, missions, corrigés, **commandes pour donner un corrigé** (US-01 à US-04, US-10) |
 | `grille-revue-R1` | nouveaux fichiers | grille de revue du sprint 1, 5 min par binôme, avec questions (à valider avant impression) |
 | `grille-revue-R2` | 11-soutenance | la grille du sprint 2, pour le 26/01 |
 | `docs/08-retrospectives.md` | dépôt du groupe | compte rendu du Scrum Master et grille de rétrospective |
-| `recapitulatif-livrables-groupe1` ou `groupe2` | 13-recapitulatifs | contrôle des livrables du sprint 1 |
+| `recapitulatif-livrables-g23b` ou `g14b` | 13-recapitulatifs | contrôle des livrables du sprint 1 |
 | `2027-13-memo-points-de-reprise-enseignant` | 01-enseignant | si une story du sprint 1 n'est pas finie : point de reprise `depart-seance-3` |
 
 **Commandes enseignante**
 
 ```bash
-cd cyberlog2027-g1
+cd cyberlog2027-g23b
 git fetch --all
 git log --oneline --graph --all -15
 git log --format='%h %an %s' origin/feature/us-03-force-brute | head
@@ -377,13 +377,13 @@ git diff --stat origin/main...origin/feature/us-03-force-brute
 **Tester la pull request d'un binôme** (second dossier, ton dossier principal reste intact) :
 
 ```bash
-git worktree add ../g1-us03 origin/feature/us-03-force-brute
-cd ../g1-us03
+git worktree add ../g23b-us03 origin/feature/us-03-force-brute
+cd ../g23b-us03
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build --config Release
 ctest --test-dir build -C Release --output-on-failure
 cd ..
-git worktree remove --force g1-us03
+git worktree remove --force g23b-us03
 ```
 
 Autre moyen : `git fetch origin pull/12/head:pr-12` puis `git switch pr-12` (remplace 12 par le numéro de la pull request), ou `gh pr checkout 12`. Ces deux dernières commandes dépendent de GitHub et n'ont pas été testées ici.
@@ -396,9 +396,9 @@ Objectif : toutes les Pull Requests du sprint 1 sont relues et fusionnées, la r
 | Heure | Durée | Étape | Détail |
 |---|---|---|---|
 | 0:00 | 5 min | Accueil | Annonce le plan : codage, revue, rétrospective. |
-| 0:05 | 45 min | Codage | Chaque binôme finit sa story. B2 (G2) écrit le code de US-02, ses tests étant déjà écrits. |
+| 0:05 | 45 min | Codage | Chaque binôme finit sa story. B2 (G14B) écrit le code de US-02, ses tests étant déjà écrits. |
 | 0:50 | 10 min | Pause | |
-| 1:00 | 30 à 40 min | **Revue R1** | Un binôme à la fois : 5 min pour présenter sa Pull Request, 5 min pour le retour du binôme relecteur (anneau). Tu remplis la grille R1 (`grille-revue-R1`, à imprimer). G1 : 30 min ; G2 : 40 min. |
+| 1:00 | 30 à 40 min | **Revue R1** | Un binôme à la fois : 5 min pour présenter sa Pull Request, 5 min pour le retour du binôme relecteur (anneau). Tu remplis la grille R1 (`grille-revue-R1`, à imprimer). G23B : 30 min ; G14B : 40 min. |
 | 1:40 | 15 min | Rétrospective du sprint 1 | Trois colonnes : ce qui a bien marché, ce qui a moins bien marché, ce qu'on change. Tu remplis la grille de rétrospective. |
 | 1:55 | 5 min | Bilan | Annonce mardi 19/01 : cours commun sur threads, mutex et sémaphore, puis la séance S3. Mercredi 20/01 : API REST, JWT, sécurité et OWASP. |
 
@@ -406,14 +406,14 @@ Objectif : toutes les Pull Requests du sprint 1 sont relues et fusionnées, la r
 
 | Groupe | Relectures |
 |---|---|
-| G1 | B1 relu par B2, B2 relu par B3, B3 relu par B1 |
-| G2 | B1 relu par B2, B2 relu par B3, B3 relu par B4, B4 relu par B1 |
+| G23B | B1 relu par B2, B2 relu par B3, B3 relu par B1 |
+| G14B | B1 relu par B2, B2 relu par B3, B3 relu par B4, B4 relu par B1 |
 
 **Tu dis, au début de la revue** : « Ce n'est pas une note. C'est un entraînement à la soutenance : montrer ce qu'on a fait et expliquer pourquoi. »
 
 Pour la grille R1, tu n'écris qu'un niveau de 1 à 4 par critère et une phrase. Les niveaux : 1 = à reprendre, 2 = partiel, 3 = satisfaisant, 4 = très satisfaisant.
 
-## Jour 6 : mardi 19 janvier, cours commun (1 h, G1 + G2) puis séance S3 (2 h par groupe)
+## Jour 6 : mardi 19 janvier, cours commun (1 h, G23B + G14B) puis séance S3 (2 h par groupe)
 
 **Cours commun, 1 h : threads, mutex, sémaphore, dans le code en C++.** Le cours théorique a été fait le 13/01 : ici on passe au code.
 
@@ -434,7 +434,7 @@ Pour la grille R1, tu n'écris qu'un niveau de 1 à 4 par critère et une phrase
 | Fichier | Où | Pour quoi |
 |---|---|---|
 | `cours-thread-mutex-semaphore` | 04-cours | support de cours avec le code (l'ancien nom du projet a été remplacé le 17/12 par « mini-projet Cyber ») |
-| `feuille-rotation-scrum-master-g1` / `g2` | nouveaux fichiers | rotation du Scrum Master : B3 pour S3 et S3 bis |
+| `feuille-rotation-scrum-master-g23b` / `g14b` | nouveaux fichiers | rotation du Scrum Master : B3 pour S3 et S3 bis |
 | `qcm-sockets-threads.html` | 04-cours | QCM de fin de cours |
 | supports du 13/01 | supports du 13/01 | rappel : diapos, fiche élève |
 
@@ -452,15 +452,15 @@ Le projet est en C++17 : n'utilise pas `std::counting_semaphore` dans le cours.
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
-| `cahier-g1-s3` ou `cahier-g2-s3` | 12-cahiers-de-seance | déroulé, missions, corrigés US-05, US-06, US-11, commandes de corrigé |
-| `guide-g1-b1` … `guide-g2-b4` | 02-guides-binomes | branche et relecture de chaque binôme |
+| `cahier-g23b-s3` ou `cahier-g14b-s3` | 12-cahiers-de-seance | déroulé, missions, corrigés US-05, US-06, US-11, commandes de corrigé |
+| `guide-g23b-b1` … `guide-g14b-b4` | 02-guides-binomes | branche et relecture de chaque binôme |
 | `2027-13-memo-points-de-reprise-enseignant` | 01-enseignant | point `depart-seance-3` si le sprint 1 n'est pas terminé |
-| `recapitulatif-livrables-groupe1` ou `groupe2` | 13-recapitulatifs | contrôle de la séance |
+| `recapitulatif-livrables-g23b` ou `g14b` | 13-recapitulatifs | contrôle de la séance |
 
 **Commandes enseignante**
 
 ```bash
-cd cyberlog2027-g1
+cd cyberlog2027-g23b
 git fetch origin
 git branch -r | grep fourni
 git diff --stat main origin/depart-seance-3
@@ -549,7 +549,7 @@ Objectif : US-13 intégrée, fiche d'expériences remplie (prédire puis observe
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
-| `cahier-g1-s3bis` ou `cahier-g2-s3bis` | 12-cahiers-de-seance | déroulé, missions, corrigés, commandes |
+| `cahier-g23b-s3bis` ou `cahier-g14b-s3bis` | 12-cahiers-de-seance | déroulé, missions, corrigés, commandes |
 | `guide-threads-mutex-semaphore` | 04-cours | **fiche d'expériences** (à imprimer) : compteur sans et avec mutex, parking à 2 places, section ThreadSanitizer |
 | `fiche-threadsanitizer-enseignant.pdf`, `sortie-tsan-demo_threads.txt` | supports du 17/12 | option A et option B, voir l'annexe G |
 | `2027-13-memo-points-de-reprise-enseignant` | 01-enseignant | point `depart-seance-3bis` |
@@ -577,7 +577,7 @@ git push -u origin reprise/seance-3bis
 
 ThreadSanitizer : annexe G (option A : sortie préparée ; option B : en direct sous Linux ou WSL).
 
-## Jour 9 : mardi 26 janvier, cours commun (1 h, G1 + G2) puis séance S4 (2 h par groupe)
+## Jour 9 : mardi 26 janvier, cours commun (1 h, G23B + G14B) puis séance S4 (2 h par groupe)
 
 **Cours commun, 1 h : les sockets.** *Le jeu de rôle « guichet » (20 minutes, sans ordinateur) est décrit dans le fichier ci-dessous.*
 
@@ -604,12 +604,12 @@ ThreadSanitizer : annexe G (option A : sortie préparée ; option B : en direct 
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
-| `cahier-g1-s4` ou `cahier-g2-s4` | 12-cahiers-de-seance | déroulé, missions, corrigés US-14, commandes |
+| `cahier-g23b-s4` ou `cahier-g14b-s4` | 12-cahiers-de-seance | déroulé, missions, corrigés US-14, commandes |
 | `grille-revue-R2` | 11-soutenance | à imprimer, une par binôme |
 | `fiche-exploitation-serveur` | 11-soutenance | à imprimer |
 | `06-cahier-recette` et `06-cahier-recette-corrige` | 07-recette | la recette à jouer en Release, et son corrigé |
 | `page-personnelle-modele` | 11-soutenance | modèle de la page personnelle |
-| `feuille-de-passage-g1` ou `g2` | 11-soutenance | à remplir avec l'ordre de passage |
+| `feuille-de-passage-g23b` ou `g14b` | 11-soutenance | à remplir avec l'ordre de passage |
 | `guide-serveur-tcp` | 04-cours | fiches d'expériences du serveur |
 
 **Commandes des étudiants : intégrer US-14 et lancer le serveur**
@@ -654,24 +654,24 @@ Fin de séance : fusions, CI verte, puis vérifie que les pages personnelles son
 
 ## Jour 11 : vendredi 29 janvier, séance S5 : soutenances (2 h par groupe)
 
-Soutenances individuelles de 10 minutes, en français, sans anglais. G1 : 6 étudiants, 60 min. G2 : 8 étudiants, 80 min.
+Soutenances individuelles de 10 minutes, en français, sans anglais. G23B : 6 étudiants, 60 min. G14B : 8 étudiants, 80 min.
 
 **Fichiers enseignant**
 
 | Fichier | Où | Pour quoi |
 |---|---|---|
 | `cahier-s5-soutenances` | 12-cahiers-de-seance | déroulé d'un passage, banque de questions par story, questions transversales |
-| `feuille-de-passage-g1`, `feuille-de-passage-g2` | 11-soutenance | à afficher |
+| `feuille-de-passage-g23b`, `feuille-de-passage-g14b` | 11-soutenance | à afficher |
 | `grille-soutenance` | 11-soutenance | une par étudiant |
 | `page-personnelle-modele` | 11-soutenance | pages personnelles |
-| `recapitulatif-livrables-groupe1` ou `groupe2` | 13-recapitulatifs | contrôle des livrables |
+| `recapitulatif-livrables-g23b` ou `g14b` | 13-recapitulatifs | contrôle des livrables |
 
 **Avant le premier passage** : poste prêt (`cyberlog`, `serveur`, `client`, `rafale`, dépôt du groupe ouvert), chronomètre, pages personnelles accessibles.
 
 **Commandes pour lancer les démonstrations**
 
 ```bash
-cd cyberlog2027-g1
+cd cyberlog2027-g23b
 git fetch origin
 git switch main
 git pull
@@ -684,9 +684,9 @@ build\cyberlog.exe <fichier de logs>
 
 ```bash
 cd cyberlog2027-correction
-git push https://github.com/2027-2CIEL/cyberlog2027-g1.git main:corrige-complet
-git push https://github.com/2027-2CIEL/cyberlog2027-g2.git main:corrige-complet
-git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g1.git corrige-complet
+git push https://github.com/2027-2CIEL/cyberlog2027-g23b.git main:corrige-complet
+git push https://github.com/2027-2CIEL/cyberlog2027-g14b.git main:corrige-complet
+git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g23b.git corrige-complet
 ```
 
 **Attention : l'historique du dépôt de correction est signé du compte personnel.** Le publier dans `2027-2CIEL` y ferait apparaître cette identité. Avant de pousser, réécris l'historique avec l'identité du compte professionnel (comme pour les autres dépôts), ou renonce à ce commit. Voir l'annexe H.
@@ -718,10 +718,10 @@ Résultat attendu : 83 tests, 0 en échec. Compile d'abord sur le poste de la sa
 
 ```bash
 git switch evolution/poo-regles
-git push https://github.com/2027-2CIEL/cyberlog2027-g1.git evolution/poo-regles
-git push https://github.com/2027-2CIEL/cyberlog2027-g2.git evolution/poo-regles
+git push https://github.com/2027-2CIEL/cyberlog2027-g23b.git evolution/poo-regles
+git push https://github.com/2027-2CIEL/cyberlog2027-g14b.git evolution/poo-regles
 git switch main
-git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g1.git evolution/poo-regles
+git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g23b.git evolution/poo-regles
 ```
 
 Même avertissement d'identité que le jour 11 (annexe H).
@@ -771,12 +771,12 @@ Les droits d'administrateur, WSL2 et le pare-feu sont les trois risques. Teste a
 
 ```bash
 cd cyberlog2027-correction
-git push https://github.com/2027-2CIEL/cyberlog2027-g1.git bonus/docker-depart
-git push https://github.com/2027-2CIEL/cyberlog2027-g2.git bonus/docker-depart
-git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g1.git bonus/docker-depart
+git push https://github.com/2027-2CIEL/cyberlog2027-g23b.git bonus/docker-depart
+git push https://github.com/2027-2CIEL/cyberlog2027-g14b.git bonus/docker-depart
+git ls-remote https://github.com/2027-2CIEL/cyberlog2027-g23b.git bonus/docker-depart
 ```
 
-Même avertissement d'identité (annexe H). **Ne publie pas** `bonus/docker-solution` avant la fin de la séance. Chaque binôme crée sa branche `feature/docker-g1-b2` (groupe et binôme).
+Même avertissement d'identité (annexe H). **Ne publie pas** `bonus/docker-solution` avant la fin de la séance. Chaque binôme crée sa branche `feature/docker-g23b-b2` (groupe et binôme).
 
 **Nettoyage après la séance, sur les postes**
 
@@ -805,8 +805,8 @@ docker system df
 2. Donne les six conseils (étape « Choix des binômes ») et laisse chacun noter deux choix avec une raison.
 3. Valide d'abord les binômes évidents (deux étudiants qui travaillent déjà ensemble et ont un niveau voisin).
 4. Pour les autres, associe un niveau 3 ou 4 avec un niveau 2, jamais un niveau 1 avec un niveau 4.
-5. Pas de trinôme : G1 a 6 étudiants (3 binômes), G2 en a 8 (4 binômes). Si un étudiant est absent, son partenaire reste en binôme en attente.
-6. Écris la composition sur la feuille de rotation du Scrum Master (`feuille-rotation-scrum-master-g1` ou `g2`, à imprimer).
+5. Pas de trinôme : G23B a 6 étudiants (3 binômes), G14B en a 8 (4 binômes). Si un étudiant est absent, son partenaire reste en binôme en attente.
+6. Écris la composition sur la feuille de rotation du Scrum Master (`feuille-rotation-scrum-master-g23b` ou `g14b`, à imprimer).
 7. Si le choix n'est pas terminé, annonce les binômes le vendredi 8/01.
 
 ## Annexe C : si un étudiant demande...
@@ -954,8 +954,8 @@ git commit -m "chore: ignorer les fichiers Code::Blocks"
 
 ```bash
 cd C:\projets
-git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/2027-2CIEL/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 cmake -S . -B build -G "CodeBlocks - MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release
 ```
 
@@ -982,8 +982,8 @@ ThreadSanitizer (TSan) surveille les accès mémoire d'un programme compilé ave
 **Enseignante**
 
 ```bash
-git clone https://github.com/2027-2CIEL/cyberlog2027-g1.git
-cd cyberlog2027-g1
+git clone https://github.com/2027-2CIEL/cyberlog2027-g23b.git
+cd cyberlog2027-g23b
 git fetch origin
 git switch -c essai-tsan origin/fourni/US-13-threads-mutex-semaphore
 cmake -S . -B build-tsan -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_FLAGS="-fsanitize=thread -g"
@@ -1014,7 +1014,7 @@ Pas de Linux ? Sous Windows 10 ou 11, installe WSL (`wsl --install` dans un term
 1. **Identité de l'historique du dépôt de correction.** Les commits de `cyberlog2027-correction` sont signés du compte personnel. Les publier dans `2027-2CIEL` (`corrige-complet`, `evolution/poo-regles`, `bonus/docker-depart`) y ferait apparaître ce compte privé. À décider : réécrire l'historique avec l'identité du compte professionnel avant publication (comme pour les dépôts étudiants), ou ne pas publier.
 2. **Nom de l'organisation.** Les cahiers de séance, les guides binômes, les mémos et le dépôt étudiant disent encore `LPROJET` pour les dépôts de groupe. Ce guide dit `2027-2CIEL`. Le dépôt de correction reste dans `LPROJET`.
 3. **Cahier S1 et guide** : alignés le 17/12 (accueil 5, rattrapage 10, backlog 15, distribution 10, conception 10, pause 10, Doxygen 15, premier test 15, tests de la story 20, bilan 10).
-4. **Fichiers fabriqués le 17/12, à valider** : `grille-revue-R1`, `jeu-de-role-guichet-sockets`, `feuille-rotation-scrum-master-g1` et `g2`, et les lots des 20/01, 27/01, 3/02. Aucun n'a été essayé en salle. Les grilles et feuilles ne remplacent aucun document officiel.
+4. **Fichiers fabriqués le 17/12, à valider** : `grille-revue-R1`, `jeu-de-role-guichet-sockets`, `feuille-rotation-scrum-master-g23b` et `g14b`, et les lots des 20/01, 27/01, 3/02. Aucun n'a été essayé en salle. Les grilles et feuilles ne remplacent aucun document officiel.
 5. **Cours thread** : corrigé le 17/12 (ancien nom du projet remplacé). Les durées du tableau de résultats viennent d'un programme de démonstration : à remesurer en salle.
 6. **Lettres des cas de reprise.** Les mémos `2027-06` et `2027-13` n'appellent pas « cas A » la même situation : ce guide décrit les gestes par leur action.
 7. **Rien n'a été essayé sur GitHub** ni sous Windows depuis cet environnement.
@@ -1024,7 +1024,7 @@ Pas de Linux ? Sous Windows 10 ou 11, installe WSL (`wsl --install` dans un term
 | Fichier | Formats | Séance |
 |---|---|---|
 | `grille-revue-R1` | docx, md, pdf | 15/01 |
-| `feuille-rotation-scrum-master-g1`, `-g2` | docx, md, pdf | 8/01 à 26/01 |
+| `feuille-rotation-scrum-master-g23b`, `-g14b` | docx, md, pdf | 8/01 à 26/01 |
 | `jeu-de-role-guichet-sockets` | docx, md, pdf | 26/01 |
 | `diapos-2001-api-rest-jwt-securite` | pdf | 20/01 |
 | `quiz-2001-api-rest-jwt-securite` | html | 20/01 |

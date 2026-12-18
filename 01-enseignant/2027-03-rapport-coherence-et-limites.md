@@ -9,7 +9,7 @@
 | Calendrier | 6 séances : S1 8/01, S2 15/01, S3 19/01, S3 bis 22/01, S4 26/01, S5 29/01 (soutenances). Sprint 1 = S1 + S2, sprint 2 = S3 + S3 bis + S4. Accompagnements du mercredi : 6, 13, 20 et 27/01, 1 h par groupe, sans code. Même calendrier partout |
 | Placement des stories | S3 : US-05, US-06, US-11 ; S3 bis : US-13 ; S4 : US-14, revue R2, Doxygen, dossier de conception, recette, rétrospective |
 | Backlog | 14 stories : 10 obligatoires (26 points) et 4 bonus (11 points), formulé de la même façon dans tous les documents |
-| Scrum Master | Groupe 1 : B1, B2, B3, B3, B1 ; groupe 2 : B1, B2, B3, B3, B4 (S1, S2, S3, S3 bis, S4) |
+| Scrum Master | Groupe G23B : B1, B2, B3, B3, B1 ; groupe G14B : B1, B2, B3, B3, B4 (S1, S2, S3, S3 bis, S4) |
 | Cours communs | 19/01 threads, mutex, sémaphore ; 26/01 sockets, sans TP |
 | Vocabulaire | « mini-projet Cyber » partout ; « point de séance » (un seul nom pour ce moment) ; l'ancien intitulé de l'épreuve n'est pas employé |
 | Noms de branches | `feature/us-xx-...` en minuscules partout, y compris dans les guides de codage ; `fourni/US-xx-...`, `bonus/US-xx-...`, `depart-seance-N` |
@@ -45,7 +45,7 @@
 
 1. **Doxygen** : les commentaires, le `Doxyfile` et l'étape de CI sont écrits mais n'ont **pas** été exécutés ici. À tester sur ta machine avant la séance S4.
 2. **Windows, Visual Studio 2022, MSVC** : le code a été compilé et testé sous Linux (GCC, CMake, ThreadSanitizer). Les sockets sous Windows (Winsock) et l'ouverture du dossier dans Visual Studio n'ont pas été exécutés. À essayer une fois sur un poste du lycée.
-3. **Nombre d'étudiants** : 2 étudiants par binôme, soit 14 étudiants (groupe 1 : 3 binômes ; groupe 2 : 4 binômes). C'est un fait donné, pas une hypothèse : les exemplaires des PDF à imprimer et les feuilles de passage en partent. Si un binôme change de taille, il faut régénérer ces documents.
+3. **Nombre d'étudiants** : 2 étudiants par binôme, soit 14 étudiants (groupe G23B : 3 binômes ; groupe G14B : 4 binômes). C'est un fait donné, pas une hypothèse : les exemplaires des PDF à imprimer et les feuilles de passage en partent. Si un binôme change de taille, il faut régénérer ces documents.
 4. **GitHub Pages** : les pages sont prêtes (`.nojekyll`) mais la publication n'a pas été testée ; elle dépend de l'organisation LPROJET.
 5. **Import TimePerformance** : non testé.
 6. **Barème** : à ta demande, le barème (C01 30 %, C03 20 %, C08 25 %, C10 25 %, soit 6, 4, 5, 5 points sur 20) figure dans le récapitulatif des livrables des étudiants.
