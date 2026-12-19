@@ -2,6 +2,92 @@
 
 Chaque document est classé par séance, groupe, binôme, type et sujet. Sur les pages web, des boutons permettent de combiner ces filtres.
 
+## Version classe (2027-2CIEL)
+
+- [Lisez-moi : version classe](14-classe-2CIEL/LISEZ-MOI.pdf)
+- Pages web : [choisir le cas](index.html) · [accueil LPROJET](index-lprojet.html) · [accueil 2027-2CIEL](index-2ciel.html)
+
+### 00-corriger-par-US
+
+- [Corrections par story : commandes prêtes à copier](14-classe-2CIEL/00-corriger-par-US/tableau-corrections-par-US.pdf)
+- [Donner le corrigé d'une story à un binôme : procédure](14-classe-2CIEL/00-corriger-par-US/guide-donner-le-corrige-d-une-story.pdf)
+
+### 01-enseignant
+
+- [Checklist de préparation avant le 5 janvier 2027](14-classe-2CIEL/01-enseignant/2027-02-checklist-preparation.pdf)
+- [Checklist de publication avec les commandes : organisation LPROJET (17 décembre 2026)](14-classe-2CIEL/01-enseignant/checklist-publication-avec-commandes.pdf)
+- [CyberLog 2027 : rapport de cohérence et limites connues](14-classe-2CIEL/01-enseignant/2027-03-rapport-coherence-et-limites.pdf)
+- [Guide enseignant pas à pas : séances, fichiers et commandes (5 janvier au 5 février 2027), version 5](14-classe-2CIEL/01-enseignant/guide-enseignante-pas-a-pas-v5.pdf)
+- [Guide pas à pas : du mardi 5 au vendredi 15 janvier 2027](14-classe-2CIEL/01-enseignant/2027-01-guide-enseignante-pas-a-pas.pdf)
+- [Mémo GitHub : commandes à copier, dépôt par dépôt, points de reprise et assistance](14-classe-2CIEL/01-enseignant/2027-06-memo-github-commandes-par-depot.pdf)
+- [Mémo complémentaire pour l'enseignante : les points de reprise](14-classe-2CIEL/01-enseignant/2027-13-memo-points-de-reprise-enseignant.pdf)
+- [Répétition à blanc : se mettre à la place d'un étudiant (avant le 5 janvier)](14-classe-2CIEL/01-enseignant/2027-04-repetition-a-blanc.pdf)
+- [Séance bonus : récapitulatif et ouverture POO (mardi 2 février 2027, 2 h)](14-classe-2CIEL/01-enseignant/2027-08-seance-bonus-recapitulatif-2-fevrier.pdf)
+- [Séance bonus Docker : guide de l'enseignante](14-classe-2CIEL/01-enseignant/2027-15-seance-docker-guide-enseignant.pdf)
+
+### 02-guides-binomes
+
+- [Guide du binôme G14B-B1](14-classe-2CIEL/02-guides-binomes/guide-g14b-b1.pdf)
+- [Guide du binôme G14B-B2](14-classe-2CIEL/02-guides-binomes/guide-g14b-b2.pdf)
+- [Guide du binôme G14B-B3](14-classe-2CIEL/02-guides-binomes/guide-g14b-b3.pdf)
+- [Guide du binôme G14B-B4](14-classe-2CIEL/02-guides-binomes/guide-g14b-b4.pdf)
+- [Guide du binôme G23B-B1](14-classe-2CIEL/02-guides-binomes/guide-g23b-b1.pdf)
+- [Guide du binôme G23B-B2](14-classe-2CIEL/02-guides-binomes/guide-g23b-b2.pdf)
+- [Guide du binôme G23B-B3](14-classe-2CIEL/02-guides-binomes/guide-g23b-b3.pdf)
+
+### 04-cours
+
+- [Guide : Visual Studio 2022 avec un projet CMake](14-classe-2CIEL/04-cours/guide-visual-studio.pdf)
+- [Guide : groupes, binômes, rôles](14-classe-2CIEL/04-cours/guide-equipes-et-roles.pdf)
+- [Guide de référence Git et GitHub : mini-projet Cyber (CyberLog 2027)](14-classe-2CIEL/04-cours/guide-git-reference.pdf)
+- [Guide Git pas à pas pour débutant complet](14-classe-2CIEL/04-cours/guide-git-pas-a-pas-debutant.pdf)
+- [Guide détaillé : Git et GitHub pas à pas](14-classe-2CIEL/04-cours/guide-git-github.pdf)
+- [Mémo Git et GitHub : les commandes à copier (étudiants)](14-classe-2CIEL/04-cours/2027-07-memo-github-commandes-etudiant.pdf)
+- [Mémo illustré : Git et GitHub dans le mini-projet Cyber](14-classe-2CIEL/04-cours/2027-12-memo-git-illustre-etudiant.pdf)
+- [ThreadSanitizer : lire une alerte de data race (S3 bis, 22/01)](14-classe-2CIEL/04-cours/fiche-threadsanitizer-etudiant.pdf)
+- [Utiliser Code::Blocks pour CyberLog](14-classe-2CIEL/04-cours/fiche-codeblocks-cyberlog.pdf)
+
+### 05-projet
+
+- [Présentation du mini-projet Cyber et planning](14-classe-2CIEL/05-projet/00-presentation-et-planning.pdf)
+
+### 06-projet-corrige
+
+- [Présentation du mini-projet Cyber et planning](14-classe-2CIEL/06-projet-corrige/00-presentation-et-planning.pdf)
+
+### 10-imprimer
+
+- [seance-s1-enseignante](14-classe-2CIEL/10-imprimer/seance-s1-enseignante.pdf)
+- [seance-s1-etudiants](14-classe-2CIEL/10-imprimer/seance-s1-etudiants.pdf)
+- [seance-s2-enseignante](14-classe-2CIEL/10-imprimer/seance-s2-enseignante.pdf)
+- [seance-s2-etudiants](14-classe-2CIEL/10-imprimer/seance-s2-etudiants.pdf)
+- [seance-s3-enseignante](14-classe-2CIEL/10-imprimer/seance-s3-enseignante.pdf)
+- [seance-s3bis-enseignante](14-classe-2CIEL/10-imprimer/seance-s3bis-enseignante.pdf)
+- [seance-s3bis-etudiants](14-classe-2CIEL/10-imprimer/seance-s3bis-etudiants.pdf)
+- [seance-s4-enseignante](14-classe-2CIEL/10-imprimer/seance-s4-enseignante.pdf)
+- [seance-s4-etudiants](14-classe-2CIEL/10-imprimer/seance-s4-etudiants.pdf)
+- [seance-s5-enseignante](14-classe-2CIEL/10-imprimer/seance-s5-enseignante.pdf)
+- [seance-s5-etudiants](14-classe-2CIEL/10-imprimer/seance-s5-etudiants.pdf)
+
+### 12-cahiers-de-seance
+
+- [Cahier de séance : Groupe G14B · S1 (ven. 8/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g14b-s1.pdf)
+- [Cahier de séance : Groupe G14B · S2 (ven. 15/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g14b-s2.pdf)
+- [Cahier de séance : Groupe G14B · S3 (mar. 19/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g14b-s3.pdf)
+- [Cahier de séance : Groupe G14B · S3 bis (ven. 22/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g14b-s3bis.pdf)
+- [Cahier de séance : Groupe G14B · S4 (mar. 26/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g14b-s4.pdf)
+- [Cahier de séance : Groupe G23B · S1 (ven. 8/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g23b-s1.pdf)
+- [Cahier de séance : Groupe G23B · S2 (ven. 15/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g23b-s2.pdf)
+- [Cahier de séance : Groupe G23B · S3 (mar. 19/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g23b-s3.pdf)
+- [Cahier de séance : Groupe G23B · S3 bis (ven. 22/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g23b-s3bis.pdf)
+- [Cahier de séance : Groupe G23B · S4 (mar. 26/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-g23b-s4.pdf)
+- [Cahier de séance S5 : les soutenances (ven. 29/01)](14-classe-2CIEL/12-cahiers-de-seance/cahier-s5-soutenances.pdf)
+
+### 13-recapitulatifs
+
+- [Récapitulatif des livrables : Groupe G14B (enseignante)](14-classe-2CIEL/13-recapitulatifs/recapitulatif-livrables-g14b.pdf)
+- [Récapitulatif des livrables : Groupe G23B (enseignante)](14-classe-2CIEL/13-recapitulatifs/recapitulatif-livrables-g23b.pdf)
+
 ## Séance
 
 ### S1

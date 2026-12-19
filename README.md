@@ -2,9 +2,10 @@
 
 **Ne pas rendre ce dépôt public.** Il contient le corrigé, les cahiers de séance et les grilles de soutenance.
 
-- Page d'accueil : [index.html](index.html).
+- Page d'accueil (choix du cas) : [index.html](index.html) · cas LPROJET : [index-lprojet.html](index-lprojet.html) · cas 2027-2CIEL : [index-2ciel.html](index-2ciel.html).
 - Pages : [tout](tout.html) · [pour tous](tous.html) · [groupe G23B](g23b.html) · [groupe G14B](g14b.html) · [séances](seances.html) · [présentations](presentations.html) · [imprimer](imprimer.html) · [kanban](09-kanban/index.html) · [enseignante](enseignante.html).
 - Liste des dépôts : [LIENS.md](LIENS.md).
+- **Cas 2027-2CIEL (classe)** : [14-classe-2CIEL](14-classe-2CIEL/LISEZ-MOI.md) · corriger par story : [procédure](14-classe-2CIEL/00-corriger-par-US/guide-donner-le-corrige-d-une-story.md) · [tableau des commandes](14-classe-2CIEL/00-corriger-par-US/tableau-corrections-par-US.md).
 - Index par mot-clé (séance, type, sujet) : [INDEX-PAR-MOTS-CLES.md](INDEX-PAR-MOTS-CLES.md).
 
 Les documents sont en PDF (lecture et impression), Word (modifiable) et Markdown (lisible sur GitHub). 
