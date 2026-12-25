@@ -17,9 +17,13 @@ Rédigez l'**attendu avant** d'exécuter, puis copiez l'**obtenu** de l'écran. 
 | CR-11 | EX-10 | Fichier vide | `data/vide.log` | | | | |
 | CR-12 | EX-11 | Fins de ligne Windows | `data/crlf.log` | | | | |
 | CR-13 | EX-09 | Sans argument | | | | | |
+| CR-14 | EX-08 | Performance | `generateur`, `cyberlog` | | | | |
 | CR-15 | EX-12 | Succès après échecs | | | | | |
+| CR-16 | EX-13 | Options | `--seuil`, `--fenetre` | | | | |
 | CR-17 | EX-14 | Dialogue réseau | `serveur`, `client` | | | | |
+| CR-18 | EX-14 | Commande inconnue | `serveur`, `client` | | | | |
 | CR-19 | EX-15 | 4 clients simultanés | `rafale 4 20000` | | | | |
 | CR-20 | EX-15 | Sans mutex | `serveur_sans_mutex` | | | | |
+| CR-21 | EX-13 | Mode parallèle | `--parallele` | | | | |
 
 Pour chaque KO : issue `bug` (étapes, attendu, obtenu), test qui échoue, correction, cas rejoué.
